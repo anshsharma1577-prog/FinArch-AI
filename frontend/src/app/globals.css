@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+--background: #051424;
+--surface: #122131;
+--surface-low: #0d1c2d;
+--surface-high: #1c2b3c;
+
+--primary: #4edea3;
+--primary-dark: #10b981;
+
+--foreground: #d4e4fa;
+--muted: #bbcabf;
+
+--border: #3c4a42;
+}
+
+body {
+background: var(--background);
+color: var(--foreground);
+font-family: Inter, Arial, sans-serif;
+}
+
+.glass-card {
+background: rgba(15, 23, 42, 0.6);
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255,255,255,0.08);
+border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.glow-effect {
+box-shadow: 0 20px 40px -15px rgba(78, 222, 163, 0.15);
+}
+
+.primary-btn {
+background: var(--primary);
+color: #003824;
+transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+transform: scale(0.98);
+}
+.glass-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+}
+
+.primary-btn {
+  background: #4edea3;
+  color: #051424;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
